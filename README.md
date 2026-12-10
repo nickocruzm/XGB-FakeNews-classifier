@@ -8,6 +8,7 @@ CS220 Final Project
 3. Allow each cell to complete.
 4. Wait for all cells to finish before reviewing results.
 5. Josh_Notebook has an additional output of a CSV file containing final AUC results.
+6. `260_Final_Project.ipynb` is the combined final-project notebook with the dataset loader, TF-IDF baseline and XGBoost experiments.
 
 --------------------
 Report
